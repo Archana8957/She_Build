@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+.heading {
+  width: 80%;
+  margin: auto;
+  background-color: #f5f0e5;
+  padding: 25px;
+  text-align: center;
+}
+
+.heading h1 {
+  color: #b83220;
+  font-size: 45px;
+  font-weight: bold;
+}
